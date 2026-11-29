@@ -39,6 +39,7 @@ h3 { margin-bottom: 18px; font-size: 16px; }
 .form-group { display: grid; gap: 7px; margin-bottom: 15px; }
 label { color: #344054; font-size: 13px; font-weight: 600; }
 input, textarea, select { width: 100%; border: 1px solid #d0d5dd; border-radius: 8px; padding: 10px 11px; color: var(--ink); background: #fff; outline: 0; }
+input[type="checkbox"] { width: auto; accent-color: var(--primary); }
 textarea { min-height: 74px; resize: vertical; }
 input:focus, textarea:focus, select:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(37, 99, 235, .12); }
 .primary-btn, .secondary-btn { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 9px 15px; border: 1px solid transparent; border-radius: 8px; font-weight: 600; transition: .15s ease; }
